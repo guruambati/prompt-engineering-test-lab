@@ -50,9 +50,6 @@ flowchart TD
 ```
 prompt-engineering-test-lab/
 ├── .github/workflows/ci.yml
-├── docs/
-│   ├── interview-notes.md
-│   └── resume-bullets.md
 ├── src/prompts/
 │   ├── templates.py           # PromptTemplate + zero/one/few-shot builders
 │   └── injection_cases.py     # 20+ injection + jailbreak test cases
